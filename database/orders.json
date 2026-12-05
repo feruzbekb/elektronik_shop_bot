@@ -1,0 +1,41 @@
+[
+    {
+        "id": 1,
+        "user_id": 5696418172,
+        "full_name": "ali valiyev",
+        "age": 21,
+        "passport_id": "AD0981190",
+        "photo_id": "AgACAgIAAxkBAAIBe2sTrN50NooGbAgEz9DvMo216SZ3AAI9JmsbIGKYSDrSjRBD_yilAQADAgADeQADPQQ",
+        "payment_type": "💵 Naqd pul",
+        "delivery_type": "Yetkazib berish",
+        "address": "samarqand u.u.joraqulov kochasi 166 j",
+        "items": [
+            {
+                "name": "Apple Watch Series 9",
+                "price": 4800000,
+                "quantity": 1,
+                "subtotal": 4800000
+            }
+        ],
+        "total_price": 4800000,
+        "status": "Rasmiylashtirildi",
+        "created_date": "2026-12-05 11:20",
+        "delivery_date": "2026-12-08"
+    },
+    {
+        "id": 2,
+        "user_id": 5696418172,
+        "full_name": "ali valiyev",
+        "age": 21,
+        "passport_id": "AD0981190",
+        "photo_id": "AgACAgIAAxkBAAIBe2sTrN50NooGbAgEz9DvMo216SZ3AAI9JmsbIGKYSDrSjRBD_yilAQADAgADeQADPQQ",
+        "payment_type": "💵 Naqd pul",
+        "delivery_type": "Yetkazib berish",
+        "address": "👤 Mening profilim",
+        "items": [],
+        "total_price": 0,
+        "status": "Rasmiylashtirildi",
+        "created_date": "2026-12-05 11:20",
+        "delivery_date": "2026-12-08"
+    }
+]

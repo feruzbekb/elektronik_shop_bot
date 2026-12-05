@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "category_id": 1,
+    "name": "iPhone 15 Pro",
+    "price": 12000000,
+    "description": "256GB, Natural Titanium, 48MP kamera, A17 Pro chip.",
+    "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600"
+  },
+  {
+    "id": 2,
+    "category_id": 1,
+    "name": "Samsung Galaxy S24 Ultra",
+    "price": 11500000,
+    "description": "512GB, Titanium Gray, S-Pen va Galaxy AI funksiyalari bilan.",
+    "image": "https://images.unsplash.com/photo-1707227156484-55c693a2b713?w=600"
+  },
+  {
+    "id": 3,
+    "category_id": 2,
+    "name": "MacBook Air M2",
+    "price": 13000000,
+    "description": "13.6 dyuym Liquid Retina ekran, 8GB RAM, 256GB SSD.",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600"
+  },
+  {
+    "id": 4,
+    "category_id": 2,
+    "name": "ASUS TUF Gaming F15",
+    "price": 10500000,
+    "description": "Intel Core i7, 16GB RAM, RTX 4060 videokarta, 144Hz ekran.",
+    "image": "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=600"
+  },
+  {
+    "id": 5,
+    "category_id": 3,
+    "name": "AirPods Pro 2",
+    "price": 2600000,
+    "description": "USB-C port, faol shovqinni kamaytirish (ANC), 30 soatgacha quvvat.",
+    "image": "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=600"
+  },
+  {
+    "id": 6,
+    "category_id": 3,
+    "name": "Logitech MX Master 3S",
+    "price": 1150000,
+    "description": "Simsiz ergonomik sichqoncha, 8000 DPI sensor, shovqinsiz tugmalar.",
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=600"
+  },
+  {
+    "id": 7,
+    "category_id": 4,
+    "name": "Apple Watch Series 9",
+    "price": 4800000,
+    "description": "45mm, GPS, yurak urishi va kislorod o'lchagich, suvga chidamli.",
+    "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600"
+  },
+  {
+    "id": 8,
+    "category_id": 4,
+    "name": "Samsung Galaxy Watch 6",
+    "price": 3200000,
+    "description": "44mm, Super AMOLED ekran, uyqu nazorati va NFC to'lov.",
+    "image": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=600"
+  }
+]
