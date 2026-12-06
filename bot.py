@@ -26,6 +26,7 @@ from handlers.cart import (
 from handlers.orders import (
     start_checkout,
     get_full_name,
+    get_phone,
     get_age,
     get_passport,
     get_photo,
@@ -35,6 +36,7 @@ from handlers.orders import (
     cancel_checkout,
     my_orders_handler,
     FULL_NAME,
+    PHONE,
     AGE,
     PASSPORT,
     PHOTO,
@@ -70,6 +72,13 @@ def main():
         entry_points=[CallbackQueryHandler(start_checkout, pattern="^checkout$")],
         states={
             FULL_NAME: [MessageHandler(Filters.text & ~Filters.command, get_full_name)],
+            PHONE: [
+                MessageHandler(
+                    Filters.contact
+                    | (Filters.text & ~Filters.command & ~Filters.regex("^❌ Bekor qilish$")),
+                    get_phone,
+                )
+            ],
             AGE: [MessageHandler(Filters.text & ~Filters.command, get_age)],
             PASSPORT: [MessageHandler(Filters.text & ~Filters.command, get_passport)],
             PHOTO: [MessageHandler(Filters.photo, get_photo)],

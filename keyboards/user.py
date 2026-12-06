@@ -1,4 +1,9 @@
-from telegram import ReplyKeyboardMarkup, InlineKeyboardMarkup, InlineKeyboardButton
+from telegram import (
+    ReplyKeyboardMarkup,
+    KeyboardButton,
+    InlineKeyboardMarkup,
+    InlineKeyboardButton,
+)
 from config import CHANNEL_URL
 
 
@@ -57,6 +62,14 @@ def cart_keyboard():
         [InlineKeyboardButton("🗑 Savatchani tozalash", callback_data="clear_cart")],
     ]
     return InlineKeyboardMarkup(buttons)
+
+
+def phone_keyboard():
+    buttons = [
+        [KeyboardButton("📱 Telefon raqamni yuborish", request_contact=True)],
+        ["❌ Bekor qilish"],
+    ]
+    return ReplyKeyboardMarkup(buttons, resize_keyboard=True, one_time_keyboard=True)
 
 
 def payment_keyboard():

@@ -37,5 +37,76 @@
         "status": "Rasmiylashtirildi",
         "created_date": "2026-12-05 11:20",
         "delivery_date": "2026-12-08"
+    },
+    {
+        "id": 3,
+        "user_id": 7443405254,
+        "full_name": "Bozorov Feruzbek",
+        "age": 21,
+        "passport_id": "AD0981190",
+        "photo_id": "AgACAgIAAxkBAAIBnmsVOF1kZPIeBAtQ0m6SrfC9tAffAAJLIWsbkE-oSF9kJZ8yz4XUAQADAgADeAADPQQ",
+        "payment_type": "💵 Naqd pul",
+        "delivery_type": "Yetkazib berish",
+        "address": "U.U.Joraqulov 166 j",
+        "items": [
+            {
+                "name": "MacBook Air M2",
+                "price": 13000000,
+                "quantity": 1,
+                "subtotal": 13000000
+            }
+        ],
+        "total_price": 13000000,
+        "status": "Rasmiylashtirildi",
+        "created_date": "2026-12-06 15:27",
+        "delivery_date": "2026-12-09"
+    },
+    {
+        "id": 4,
+        "user_id": 7443405254,
+        "full_name": "Bozorov Feruzbek",
+        "phone": "+998948967377",
+        "age": 21,
+        "passport_id": "AD0981190",
+        "photo_id": "AgACAgIAAxkBAAIBnmsVOF1kZPIeBAtQ0m6SrfC9tAffAAJLIWsbkE-oSF9kJZ8yz4XUAQADAgADeAADPQQ",
+        "payment_type": "💳 Karta orqali",
+        "delivery_type": "Olib ketish",
+        "address": "Topshirish punkti (Chilonzor)",
+        "items": [
+            {
+                "name": "iPhone 15 Pro",
+                "price": 12000000,
+                "quantity": 1,
+                "subtotal": 12000000
+            }
+        ],
+        "total_price": 12000000,
+        "status": "Rasmiylashtirildi",
+        "created_date": "2026-12-06 15:57",
+        "delivery_date": "2026-12-07"
+    },
+    {
+        "id": 5,
+        "user_id": 7443405254,
+        "full_name": "Bozorov Feruzbek",
+        "phone": "+998948967377",
+        "age": 21,
+        "passport_id": "AD0981190",
+        "photo_id": "AgACAgIAAxkBAAIBpmsVOJfmQt-6ycFVa3OEnFPtf-lkAAJOIWsbkE-oSCW2vOQ3SxWIAQADAgADeQADPQQ",
+        "payment_type": "💳 Karta orqali",
+        "delivery_type": "Yetkazib berish",
+        "address": "U.U.Joraqulov 166j",
+        "items": [
+            {
+                "name": "MacBook Air M2",
+                "price": 13000000,
+                "quantity": 1,
+                "subtotal": 13000000
+            }
+        ],
+        "total_price": 13000000,
+        "status": "Rasmiylashtirildi",
+        "created_date": "2026-12-06 16:04",
+        "delivery_date": "2026-12-09"
     }
 ]

@@ -8,7 +8,6 @@ def create_order(user_id: int, customer_info: dict, items: list, total_price: in
     orders = read_json(ORDERS_FILE, [])
     new_id = len(orders) + 1
 
-    # Olib ketish bo'lsa 1 kunda, yetkazib berish bo'lsa 3 kunda yetib boradi
     days = 1 if customer_info["delivery_type"] == "Olib ketish" else 3
     delivery_date = (datetime.now() + timedelta(days=days)).strftime("%Y-%m-%d")
 
@@ -16,6 +15,7 @@ def create_order(user_id: int, customer_info: dict, items: list, total_price: in
         "id": new_id,
         "user_id": user_id,
         "full_name": customer_info["full_name"],
+        "phone": customer_info["phone"],
         "age": customer_info["age"],
         "passport_id": customer_info["passport_id"],
         "photo_id": customer_info["photo_id"],
@@ -31,7 +31,6 @@ def create_order(user_id: int, customer_info: dict, items: list, total_price: in
     orders.append(order)
     write_json(ORDERS_FILE, orders)
     return order
-
 
 def get_user_orders(user_id: int):
     orders = read_json(ORDERS_FILE, [])
